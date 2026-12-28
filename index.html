@@ -1083,42 +1083,60 @@
           </div>
 
 <! Start Contact Form >
+<section id="contact">
+  <h2>Contact Gregory's Golf</h2>
 
-<div class="col-lg-6">
-  <form id="contact-form" class="php-email-form">
-    <div class="row gy-4">
+  <form action="https://formsubmit.co/63a3fd1c68a7012319f131bfabc3dd41"
+        method="POST">
 
-      <!-- Name Field -->
-      <div class="col-md-6">
-        <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-      </div>
+    <label for="name">Your Name</label>
+    <input type="text"
+           id="name"
+           name="name"
+           required>
 
-      <!-- Email Field -->
-      <div class="col-md-6">
-        <input type="email" class="form-control" name="email" placeholder="Your Email" required>
-      </div>
+    <label for="email">Email Address</label>
+    <input type="email"
+           id="email"
+           name="email"
+           required>
 
-      <!-- Subject Field -->
-      <div class="col-12">
-        <input type="text" class="form-control" name="subject" placeholder="Subject" required>
-      </div>
+    <label for="phone">Telephone Number</label>
+    <input type="tel"
+           id="phone"
+           name="phone">
 
-      <!-- Message Field -->
-      <div class="col-12">
-        <textarea class="form-control" name="message" rows="6" placeholder="Message" required></textarea>
-      </div>
+    <label for="service">Enquiry Type</label>
+    <select id="service" name="service">
+      <option>Golf Club Fitting</option>
+      <option>General Enquiry</option>
+      <option>Other</option>
+    </select>
 
-      <!-- Feedback Section -->
-      <div class="col-12 text-center">
-        <div class="loading" style="display: none;">Loading...</div>
-        <div class="sent-message" style="display: none;">Your message has been sent. Thank you!</div>
+    <label for="message">Your Message</label>
+    <textarea id="message"
+              name="message"
+              rows="5"
+              required></textarea>
 
-        <!-- Submit Button -->
-        <button type="submit" class="btn btn-primary">Send Message</button>
-      </div>
+    <input type="hidden"
+           name="_subject"
+           value="New Gregory's Golf Website Enquiry">
 
-    </div>
+    <input type="text"
+           name="_honey"
+           style="display:none"
+           tabindex="-1"
+           autocomplete="off">
+
+    <button type="submit">
+      Send Enquiry
+    </button>
+
   </form>
+</section>
+<! End Contact Form >
+          
 </div>
 
 
