@@ -1444,9 +1444,10 @@ document.getElementById('gregory-contact-form')
       status.textContent =
         'Connection error. Please try again.';
 
-    } finally {
-      button.disabled = false;
-    }
+ } finally {
+  form.reset();
+  button.disabled = false;
+}
 
   });
 </script>
