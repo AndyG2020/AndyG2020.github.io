@@ -2869,30 +2869,34 @@ section,
    CLUB FITTING - FONT CONSISTENCY
 ===================================== */
 
-/* Main text */
-#club-fitting {
+/* =====================================
+   CLUB FITTING - FONT CONSISTENCY
+===================================== */
+
+/* Main section font */
+.golf-fitting {
   font-family: var(--default-font);
 }
 
-/* All headings */
-#club-fitting h1,
-#club-fitting h2,
-#club-fitting h3,
-#club-fitting h4,
-#club-fitting h5,
-#club-fitting h6 {
+/* Headings - Montserrat */
+.golf-fitting h1,
+.golf-fitting h2,
+.golf-fitting h3,
+.golf-fitting h4,
+.golf-fitting h5,
+.golf-fitting h6 {
   font-family: var(--heading-font);
 }
 
-/* Paragraphs and card text */
-#club-fitting p,
-#club-fitting span,
-#club-fitting li {
+/* Body text - Open Sans */
+.golf-fitting p,
+.golf-fitting span,
+.golf-fitting li {
   font-family: var(--default-font);
 }
 
-/* Buttons and links */
-#club-fitting a,
-#club-fitting button {
+/* Buttons and links - Open Sans */
+.golf-fitting a,
+.golf-fitting button {
   font-family: var(--default-font);
 }
