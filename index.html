@@ -29,7 +29,132 @@
 
     <!-- Gregory's Golf Contact Form Styling -->
 <style>
+          /* GREGORY'S GOLF FITTING SECTION */
 
+.golf-fitting {
+  padding: 90px 20px;
+  background: #f5f7f5;
+  font-family: Arial, sans-serif;
+}
+
+.fitting-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.fitting-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.fitting-label {
+  color: #198754;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.fitting-heading h2 {
+  font-size: 38px;
+  color: #202820;
+  margin: 15px 0;
+}
+
+.fitting-heading p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #666;
+}
+
+/* CARD GRID */
+
+.fitting-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* INDIVIDUAL CARDS */
+
+.fitting-card {
+  background: white;
+  padding: 35px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e9e5;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+  transition: all 0.3s ease;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.fitting-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  border-color: #198754;
+}
+
+.fitting-icon {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.fitting-card h3 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.fitting-card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.fitting-card a {
+  display: inline-block;
+  margin-top: 25px;
+  color: #198754;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fitting-card a:hover {
+  color: #105c38;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+  .fitting-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .fitting-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fitting-heading h2 {
+    font-size: 29px;
+  }
+
+  .golf-fitting {
+    padding: 60px 15px;
+  }
+
+}
+
+  
 .gregory-contact-form {
   background: #ffffff;
   padding: 35px;
