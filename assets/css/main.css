@@ -2864,3 +2864,35 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 60%);
   font-size: 14px;
 }
+
+/* =====================================
+   CLUB FITTING - FONT CONSISTENCY
+===================================== */
+
+/* Main text */
+#club-fitting {
+  font-family: var(--default-font);
+}
+
+/* All headings */
+#club-fitting h1,
+#club-fitting h2,
+#club-fitting h3,
+#club-fitting h4,
+#club-fitting h5,
+#club-fitting h6 {
+  font-family: var(--heading-font);
+}
+
+/* Paragraphs and card text */
+#club-fitting p,
+#club-fitting span,
+#club-fitting li {
+  font-family: var(--default-font);
+}
+
+/* Buttons and links */
+#club-fitting a,
+#club-fitting button {
+  font-family: var(--default-font);
+}
